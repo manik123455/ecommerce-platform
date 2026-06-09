@@ -1,0 +1,15 @@
+# Environment secrets
+backend/.env
+frontend/.env
+.env
+
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+node_modules/
+
+# Build output
+frontend/dist/
+
+# Logs
+*.log
